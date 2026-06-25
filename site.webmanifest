@@ -1,0 +1,15 @@
+{
+  "name": "M.A.D Landscape Services & More LLC",
+  "short_name": "M.A.D Landscape",
+  "description": "Locally owned landscaping and lawn care in Urbana and Champaign-Urbana, Illinois.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F6F1",
+  "theme_color": "#1F3D2B",
+  "icons": [
+    { "src": "/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
