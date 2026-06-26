@@ -121,18 +121,48 @@ IMAGES
 - Include a project gallery section on Home and on the Services hub using these images.
 - Add width/height attributes and loading="lazy" on below-the-fold images. Do not use competitor photos.
 
-Photo URLs (M.A.D's own work):
-1.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-01.jpg  (landscaping / lawn work, square)
-2.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-02.jpg  (wide lawn / mowing — good hero candidate)
-3.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-03.jpg  (flower-lined walkway with fresh mulch — strong hero/feature)
-4.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-04.jpg  (landscaped yard, wide)
-5.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-05.jpg  (landscaping work, wide)
-6.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-06.jpg  (mulch beds / landscape install, wide)
-7.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-07.jpg  (landscaping work, wide)
-8.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-08.jpg  (landscaping work, wide)
-9.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-09.jpg  (landscaping work, portrait)
-10. https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-10.jpg  (mulch bed / planting, wide)
-11. https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-11.jpg  (pressure washing service, portrait)
+Photo URLs (M.A.D's own work — 38 real job photos). Pattern: https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-NN.jpg where NN is 01 through 38.
+
+mad-gbp-03 is the flower-lined walkway with fresh mulch — use it as the homepage hero. The set covers mowing, mulch/bed installs, paver and flagstone patios, stone walkways, tree and shrub work, commercial lot landscaping, and pressure washing. Spread them across the homepage hero, the project gallery, and the relevant service pages. Full list:
+
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-01.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-02.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-03.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-04.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-05.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-06.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-07.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-08.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-09.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-10.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-11.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-12.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-13.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-14.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-15.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-16.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-17.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-18.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-19.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-20.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-21.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-22.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-23.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-24.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-25.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-26.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-27.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-28.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-29.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-30.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-31.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-32.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-33.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-34.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-35.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-36.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-37.jpg
+https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-38.jpg
 
 ============================
 CONTENT RULES
