@@ -115,10 +115,24 @@ Direction: "Modern grounded landscaping" — clean, premium, outdoorsy, trustwor
 ============================
 IMAGES
 ============================
-- Use the company's own photos from their Facebook and Instagram (links above) for the hero, gallery, and service sections so the work shown is genuinely theirs. Reference them with descriptive local file names in an /images folder and leave clearly labeled placeholder slots where I should drop each downloaded photo.
+- Use the company's REAL photos, already hosted on their own Cloudinary CDN (URLs listed below). Use them directly via these https URLs for the hero, project gallery, and service sections. These are the company's own work, pulled from their Google Business Profile. No placeholders needed.
+- Distribute the photos across the site: pick a strong wide shot for the homepage hero, use the rest in the project gallery and as supporting images on relevant service pages.
 - Every image needs descriptive, keyword-aware alt text (e.g. "Freshly mowed front lawn in Urbana IL").
-- Include a project gallery section on Home and on the Services hub.
-- Do not hotlink third-party images and do not use competitor photos.
+- Include a project gallery section on Home and on the Services hub using these images.
+- Add width/height attributes and loading="lazy" on below-the-fold images. Do not use competitor photos.
+
+Photo URLs (M.A.D's own work):
+1.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-01.jpg  (landscaping / lawn work, square)
+2.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-02.jpg  (wide lawn / mowing — good hero candidate)
+3.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-03.jpg  (flower-lined walkway with fresh mulch — strong hero/feature)
+4.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-04.jpg  (landscaped yard, wide)
+5.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-05.jpg  (landscaping work, wide)
+6.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-06.jpg  (mulch beds / landscape install, wide)
+7.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-07.jpg  (landscaping work, wide)
+8.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-08.jpg  (landscaping work, wide)
+9.  https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-09.jpg  (landscaping work, portrait)
+10. https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-10.jpg  (mulch bed / planting, wide)
+11. https://res.cloudinary.com/djp1yfsj5/image/upload/mad-gbp-11.jpg  (pressure washing service, portrait)
 
 ============================
 CONTENT RULES
@@ -149,7 +163,7 @@ A few things to fill in before or right after you run this, since I could not co
 - **Business hours** are not listed publicly. Add the real hours or the prompt will guess.
 - **Email** `valadezgustavo25@gmail.com` is a personal-style Gmail. Consider a branded inbox before publishing it sitewide, or keep contact to the phone number and form.
 - **Owner name** for the About page and Article author schema. The email suggests "Gustavo Valadez." Confirm before publishing.
-- **Photos**: the prompt tells the tool to leave labeled placeholder slots. You will download the real shots from their [Facebook](https://www.facebook.com/M.A.DLandscapemadlandsc/) and [Instagram](https://www.instagram.com/m.a.d_landscape_services/) and drop them into `/images`. I can browse and pull those for you in a separate step if you want.
+- **Photos**: DONE. All 11 of M.A.D's own photos from their Google Business Profile are uploaded to your Cloudinary assets (Dab folder, named mad-gbp-01 through mad-gbp-11) and the real URLs are now embedded in the IMAGES section above. The build tool will use them directly — nothing to drop in manually.
 - **Reviews**: the 4.8 rating is from Angi. Keep `aggregateRating` honest and only show real review text you are authorized to use, so you stay inside Google's structured-data rules.
 
 Want me to also generate a second prompt for the GoHighLevel version, or go ahead and pull their social photos into an images folder?
