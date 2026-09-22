@@ -366,3 +366,11 @@ a.pill:hover::before { background: #fff; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn:hover, .card:hover { transform: none; }
 }
+
+/* SMS consent checkboxes (contact form) */
+.consent { display: grid; gap: .8rem; }
+.consent__item { display: flex; align-items: flex-start; gap: .6rem; }
+.consent__item input[type="checkbox"] { margin-top: .2em; flex: 0 0 auto; width: 1rem; height: 1rem; accent-color: var(--forest, #1F3D2B); }
+.consent__item label { font-size: .85rem; line-height: 1.55; color: var(--muted); cursor: pointer; }
+.form__note.center { text-align: center; }
+.form__note.center a { text-decoration: underline; }

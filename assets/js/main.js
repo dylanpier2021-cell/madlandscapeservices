@@ -92,6 +92,15 @@
       });
     });
 
+    // Mirror optional SMS consent checkboxes into their hidden yes/no fields
+    form.querySelectorAll("input[type='checkbox'][data-consent]").forEach(function (box) {
+      var hidden = form.querySelector("input[type='hidden'][name='" + box.getAttribute("data-consent") + "']");
+      if (!hidden) return;
+      var sync = function () { hidden.value = box.checked ? "yes" : "no"; };
+      box.addEventListener("change", sync);
+      sync();
+    });
+
     form.addEventListener("submit", function (e) {
       // Honeypot: silently drop bots
       var hp = form.querySelector(".hp-field");
